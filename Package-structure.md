@@ -5,13 +5,22 @@ Compress and upload the file with an extension of `zip` and include a 3rdparty f
 ### Structure
 ```
 3rdparty
+├ id.txt        # Specify pragma(load lib) for cling compier. cip will not write auto load lib sequence if this file exists.
 ├ include
 ├ lib
-│ ├ .           # Library files that are independent of the compilation(e.g *.o for gnuc)
+│ ├ .           # Library files that are independent of the compilation(e.g *.a for gnuc)
 │ ├ Debug       # Debug Library Files for Visual Studio
 │ └ Release     # Release Library Files for Visual Studio
 └ bin
   ├ .           # Shared library files that are independent of the compilation(e.g *.so for gnuc)
   ├ Debug       # Debug Shared library Files for Visual Studio
   └ Release     # Release Shared library Files for Visual Studio
+```
+
+
+### Example of id.exe
+```
+#pragma cling load("libmkl_core")
+#pragma cling load("libmkl_sequential")
+#pragma cling load("libmkl_intel_lp64")
 ```
