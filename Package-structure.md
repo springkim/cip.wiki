@@ -1,7 +1,7 @@
 ### Extension
 `*.tir` which means Tire.
 ### Compression
-Compress and upload the file with an extension of 7z and include a 3rdparty folder. and change extension as tir.
+Compress and upload the file with an extension of `zip` and include a 3rdparty folder. and change extension as `tir`.
 ### Structure
 ```
 3rdparty
