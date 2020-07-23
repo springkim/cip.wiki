@@ -5,7 +5,7 @@ Compress and upload the file with an extension of `zip` and include a 3rdparty f
 ### Structure
 ```
 3rdparty
-├ id.txt        # Specify pragma(load lib) for cling compier. cip will not write auto load lib sequence if this file exists.
+├ ld.txt        # Specify pragma(load lib) for cling compier. cip will not write auto load lib sequence if this file exists.
 ├ include
 ├ lib
 │ ├ .           # Library files that are independent of the compilation(e.g *.a for gnuc)
