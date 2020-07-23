@@ -6,6 +6,7 @@ Compress and upload the file with an extension of `zip` and include a 3rdparty f
 ```
 3rdparty
 ├ ld.txt        # Specify pragma(load lib) for cling compier. cip will not write auto load lib sequence if this file exists.
+├ op.txt        # Specify pragma(whatever) for msvc compier. cip will write auto load lib sequence with this options.
 ├ include
 ├ lib
 │ ├ .           # Library files that are independent of the compilation(e.g *.a for gnuc)
