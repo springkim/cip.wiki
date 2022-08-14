@@ -25,3 +25,8 @@ Compress and upload the file with an extension of `zip` and include a 3rdparty f
 #pragma cling load("libmkl_sequential")
 #pragma cling load("libmkl_intel_lp64")
 ```
+
+### Example of op.txt
+```
+#pragma comment(linker,"-INCLUDE:?warp_size@cuda@at@@YAHXZ")
+```
