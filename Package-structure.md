@@ -30,3 +30,27 @@ Compress and upload the file with an extension of `zip` and include a 3rdparty f
 ```
 #pragma comment(linker,"-INCLUDE:?warp_size@cuda@at@@YAHXZ")
 ```
+
+
+## Visual Studio
+#### [구성 속성]->[C/C++]->[일반]->[추가 포함 디렉터리]
+```
+$(SolutionDir)3rdparty/include/
+```
+
+#### [구성 속성]->[링커]->[일반]->[추가 라이브러리 디렉터리]
+```
+$(SolutionDir)/3rdparty/lib/$(Configuration)/
+$(SolutionDir)/3rdparty/lib/
+```
+
+#### [구성 속성]->[빌드 이벤트]->[빌드 후 이벤트]->[명령줄]
+```
+xcopy /d /i /Y "$(SolutionDir)3rdparty\bin\$(Configuration)\*.*" "$(TargetDir)"
+xcopy /d /i /Y "$(SolutionDir)3rdparty\bin\*.*" "$(TargetDir)"
+```
+
+#### [구성 속성]->[디버깅]->[작업 디렉터리]
+```
+$(OutDir)
+```
